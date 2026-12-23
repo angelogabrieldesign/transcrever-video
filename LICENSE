@@ -1,0 +1,13 @@
+Transcrever Vídeo
+Copyright (c) 2026 Ângelo Gabriel Designer. Todos os direitos reservados.
+
+Você pode usar e adaptar esta skill, de graça, para você e nos seus projetos, inclusive com clientes.
+
+Você não pode vender esta skill nem publicar cópias dela. Para compartilhar, envie o link do
+repositório original. O crédito "Ângelo Gabriel Designer" deve permanecer.
+
+Fornecida "como está", sem garantia de nenhum tipo. Quem usa responde pelos vídeos que transcreve e
+pelos direitos sobre eles.
+
+Os programas usados pela skill (whisper.cpp, FFmpeg e yt-dlp) são instalados à parte e têm licenças
+próprias.

@@ -1,0 +1,1 @@
+Guarde aqui o modelo de voz: ggml-small.bin ou ggml-medium.bin (veja o SKILL.md).

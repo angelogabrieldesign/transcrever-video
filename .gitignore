@@ -1,0 +1,10 @@
+# modelo de voz e vídeos: pesados ou de terceiros, nunca vão para o git
+*.bin
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+transcricoes/
+.DS_Store
